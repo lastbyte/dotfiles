@@ -9,6 +9,9 @@ return {
 		},
 		-- FIXED: Moved opts inside the neo-tree block
 		opts = {
+			filesystem = {
+				use_libuv_file_watcher = true, -- Automatically refreshes when files change externally
+			},
 			window = {
 				mappings = {
 					-- Overwrite 'q' to use native close instead of generic quit

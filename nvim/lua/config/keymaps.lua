@@ -14,6 +14,7 @@ end, { expr = true, silent = true, desc = "Up (wrap-aware)" })
 
 -- save file
 vim.keymap.set("i", "<C-s>", "<Esc>:w<CR>i", { desc = "save current buffer" })
+vim.keymap.set("i", "<C-a>", "<Esc>ggyG", { desc = "select while file/buffer" })
 vim.keymap.set("i", "<S-Tab>", "<C-d>", { desc = "indent left" })
 vim.keymap.set("n", "<leader>c", ":nohlsearch<CR>", { desc = "Clear search highlights" })
 vim.keymap.set("n", "n", "nzzzv", { desc = "Next search result (centered)" })
